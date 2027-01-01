@@ -5,6 +5,7 @@
 
 | 软件名称                  | 简介 / 功能描述                        | 来源 / 项目地址                                                                           |
 | --------------------- | -------------------------------- | ----------------------------------------------------------------------------------- |
+| luci-app-run        | 软件安装器             | [wukongdaily/luci-app-run](https://github.com/wukongdaily/luci-app-run)                 |
 | luci-app-store        | iStore应用商店(0.1.30-1)             | [linkease/luci-app-store](https://github.com/linkease/istore)                 |
 | luci-app-quickstart   | iStore首页和网络向导                  | [linkease/luci-app-quickstart](https://github.com/linkease/nas-packages-luci/tree/main/luci/luci-app-quickstart)
 | luci-app-unishare             | 统一文件共享(linkease/nas-packages-luci) | [webdav共享](https://github.com/linkease/nas-packages-luci/tree/main/luci/luci-app-unishare)                      |
@@ -39,8 +40,7 @@
 ## 如何集成到AutoBuildImmortalWrt
 https://github.com/wukongdaily/AutoBuildImmortalWrt/discussions/209
 ## ❤️其它GitHub Action项目推荐🌟 （建议收藏）⬇️
-- ### [一键生成run插件] 🆕
-- https://github.com/wukongdaily/RunFilesBuilder<br>
+
 - ### [一键生成docker离线镜像] 🆕
 - https://github.com/wukongdaily/DockerTarBuilder<br>
 - ### [OpenWrt/Armbian IMG安装器ISO] 🆕
